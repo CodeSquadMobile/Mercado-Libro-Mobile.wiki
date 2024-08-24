@@ -1,0 +1,5 @@
+### Welcome to the Mercado Libro Mobile wiki!
+El objetivo de este proyecto es ofrecer a los usuarios una experiencia sencilla, accesible y eficiente para explorar, seleccionar y comprar libros desde sus dispositivos móviles.
+El MVP de Mercadolibro se centrará en proporcionar las funcionalidades básicas que permitan a los usuarios registrarse, iniciar sesión, navegar por una galería de libros y realizar compras a través de un carrito. La aplicación será desarrollada utilizando Android Studio y Java, asegurando compatibilidad con dispositivos Android a partir de la API 21 (Android 5.0 Lollipop). Además, se implementará un sistema de autenticación seguro mediante JWT o Auth0, y se seguirán criterios de diseño que aseguren la accesibilidad y usabilidad de la aplicación.
+
+Esta actividad formativa, de complejidad gradual y creciente, deberá llevarse a cabo por todos los estudiantes, mediante la supervisión de los docentes quienes orientarán la propuesta de acuerdo a las ideas innovadoras y/o de necesidades potenciales en el mundo actual.
