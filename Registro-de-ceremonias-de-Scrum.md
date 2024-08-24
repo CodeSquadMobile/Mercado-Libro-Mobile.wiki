@@ -1,7 +1,5 @@
 ### _Sprint 0 Planning_
-<p>23/08:</p>
-<p>Primera reunión oficial del nuevo equipo conformado. </p>
-<p>Fork del repositorio antiguo al nuevo repositorio Mercado-Libro-Mobile. </p>
+https://drive.google.com/drive/folders/1il1azoGmUvRBj9abKS-1ykRLhx8X86eB
 
 ### _Daily Sprint 0_ 
 https://docs.google.com/spreadsheets/d/101Qx0vxAet3-ivoUGwf7TmjLvUypqVyVbEngbgSTFNY/edit?usp=drive_link
