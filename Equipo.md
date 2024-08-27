@@ -6,3 +6,4 @@
 | Plaza Leonardo                 | leonardoplaza70@hotmail.com  | Leopladom          | Developer             |
 | Agustín Amazzagatti            | agus.ammazzagatti@gmail.com  | amazzagattiagustin | Developer             |
 | Nobiltá Ivette Jael            | nobiltaivette@gmail.com      | IvetteJN           | Scrum Master/Developer|
+| De La Fuente Luciano            | Luciano_dlf@hotmail.com      | Luchodlf           |            Developer|
