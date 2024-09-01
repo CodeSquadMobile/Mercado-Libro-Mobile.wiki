@@ -5,5 +5,10 @@
 [Sprint 0 DAILY](https://docs.google.com/spreadsheets/d/101Qx0vxAet3-ivoUGwf7TmjLvUypqVyVbEngbgSTFNY/edit?usp=drive_link)
 
 ### _Sprint 1 Planning_
+[Sprint 1 Planning](https://drive.google.com/file/d/1hDVncMwz-CC4yKnZi8SDqw5vjBotM-t5/view?usp=drive_link)
+
+### _Daily Sprint 0_ 
+[Sprint 1 DAILY](https://docs.google.com/spreadsheets/d/1mwkLODumFvsDvjlHmugFYXhNQLplZMzWdLt541QSdBo/edit?usp=drive_link)
+
 ### _Sprint 2 Review_
 ### _Sprint 2 Retrospective_
