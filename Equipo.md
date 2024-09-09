@@ -7,3 +7,7 @@
 | Agustín Ammazzagatti            | agus.ammazzagatti@gmail.com  | amazzagattiagustin | Developer             |
 | Nobiltá Ivette Jael             | nobiltaivette@gmail.com      | IvetteJN           | Scrum Master/Developer|
 | De La Fuente Luciano            | Luciano_dlf@hotmail.com      | Luchodlf           | Developer             |
+
+BAJAS 9 de septiembre:
+- Agustin Ammazzagatti
+- Luciano De La Fuente
