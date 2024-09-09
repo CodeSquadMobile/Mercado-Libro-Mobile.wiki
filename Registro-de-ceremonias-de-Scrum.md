@@ -4,11 +4,23 @@
 ### _Daily Sprint 0_ 
 [Sprint 0 DAILY](https://docs.google.com/spreadsheets/d/101Qx0vxAet3-ivoUGwf7TmjLvUypqVyVbEngbgSTFNY/edit?usp=drive_link)
 
+### _Sprint 0 Review_
+### _Sprint 0 Retrospective_
+
 ### _Sprint 1 Planning_
 [Sprint 1 Planning](https://drive.google.com/file/d/1hDVncMwz-CC4yKnZi8SDqw5vjBotM-t5/view?usp=drive_link)
 
-### _Daily Sprint 0_ 
+BAJAS 9 de septiembre:
+- Agustin Ammazzagatti
+- Luciano De La Fuente
+
+### _Daily Sprint 1_ 
 [Sprint 1 DAILY](https://docs.google.com/spreadsheets/d/1mwkLODumFvsDvjlHmugFYXhNQLplZMzWdLt541QSdBo/edit?usp=drive_link)
 
+### _Sprint 1 Review_
+### _Sprint 1 Retrospective_
+
+### _Sprint 2 Planning_
+### _Daily Sprint 2_ 
 ### _Sprint 2 Review_
 ### _Sprint 2 Retrospective_
