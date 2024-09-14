@@ -1,15 +1,15 @@
-** * [[Home ‐ MercadoLibro]]**
+ * [[Home ‐ MercadoLibro]]
 
- *** [[Backend]]**
+ * [[Backend]]
 
- *** [[Frontend]]**
+ * [[Frontend]]
 
- *** [[Documento IEEE830]]**
+ * [[Documento IEEE830]]
 
- *** [[Testing]]**
+ * [[Testing]]
 
- *** [[Ciberseguridad]]**
+ * [[Ciberseguridad]]
 
- *** [[Esquema de Branching]]**
+ * [[Esquema de Branching]]
 
- *** [[Registro de ceremonias de Scrum]]**
+ * [[Registro de ceremonias de Scrum]]
