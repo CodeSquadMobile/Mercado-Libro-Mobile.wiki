@@ -2,7 +2,7 @@ A continuación se adjuntan los documentos pertinentes:
 
 ## Modelo relacional
 
-![MER](https://github.com/user-attachments/assets/b2a98901-1ac3-4c57-a3ca-870d4af84198)
+![MER con Django](https://github.com/user-attachments/assets/0d331551-8d28-4054-85c6-0ae8f7962380)
 
 ## Diagrama Entidad Relación
 
