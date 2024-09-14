@@ -9,6 +9,8 @@
 
 ### _Sprint 0 Retrospective_
 
+[Sprint 0 Retrospective](https://ideaboardz.com/for/Sprint%200/5375698)
+
 ### _Sprint 1 Planning_
 [Sprint 1 Planning](https://drive.google.com/file/d/1hDVncMwz-CC4yKnZi8SDqw5vjBotM-t5/view?usp=drive_link)
 
