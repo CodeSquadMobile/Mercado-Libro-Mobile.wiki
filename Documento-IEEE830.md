@@ -4,4 +4,4 @@ A continuación, se adjunta el documento correspondiente a este proyecto.
 
 ### [IEEE 830](https://drive.google.com/file/d/12Zc4vhQToo7h8hhppt4W3msRv1XKVTJj/view?usp=drivesdk)
 
-### [Anexo II Documento IEEE830]
+### [Anexo II Documento IEEE830](https://docs.google.com/document/d/1otpn8CSxslDtyM38kBMHkOsGK4weI9pPyZtytk2buiM/edit?usp=drive_link)
