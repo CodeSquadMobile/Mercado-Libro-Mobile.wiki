@@ -2,4 +2,6 @@ La especificación de requisitos de software es una descripción completa del co
 
 A continuación, se adjunta el documento correspondiente a este proyecto.
 
-[IEEE 830](https://drive.google.com/file/d/12Zc4vhQToo7h8hhppt4W3msRv1XKVTJj/view?usp=drivesdk)
+### [IEEE 830](https://drive.google.com/file/d/12Zc4vhQToo7h8hhppt4W3msRv1XKVTJj/view?usp=drivesdk)
+
+### [Anexo II Documento IEEE830]
