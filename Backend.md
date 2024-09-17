@@ -1,3 +1,7 @@
+Repositorio Backend: 
+
+https://github.com/CodeSquadMobile/Backend-Mercado-Libro-Mobile
+
 A continuación se adjuntan los documentos pertinentes:
 
 ## Modelo relacional
