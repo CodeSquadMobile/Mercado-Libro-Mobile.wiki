@@ -17,6 +17,8 @@
 BAJAS 9 de septiembre:
 - Agustin Ammazzagatti
 - Luciano De La Fuente
+BAJAS 17 de septiembre:
+- Victoria Ayala
 
 ### _Daily Sprint 1_ 
 [Sprint 1 DAILY](https://docs.google.com/spreadsheets/d/1mwkLODumFvsDvjlHmugFYXhNQLplZMzWdLt541QSdBo/edit?usp=drive_link)
