@@ -17,6 +17,7 @@
 BAJAS 9 de septiembre:
 - Agustin Ammazzagatti
 - Luciano De La Fuente
+
 BAJAS 17 de septiembre:
 - Victoria Ayala
 
@@ -24,9 +25,17 @@ BAJAS 17 de septiembre:
 [Sprint 1 DAILY](https://docs.google.com/spreadsheets/d/1mwkLODumFvsDvjlHmugFYXhNQLplZMzWdLt541QSdBo/edit?usp=drive_link)
 
 ### _Sprint 1 Review_
+En análisis...
+
 ### _Sprint 1 Retrospective_
+[Sprint 1 Retrospective](https://ideaboardz.com/for/Sprint%201/5388606)
 
 ### _Sprint 2 Planning_
+[Sprint 2 PLANNING](https://docs.google.com/document/d/1T9Z936aW0WJ8aBUQdZx-m8bMQqa1DhFq74y4Pxq2SKU/edit#heading=h.84il5kczplcr)
+
 ### _Daily Sprint 2_ 
+[Sprint 2 DAILY](https://docs.google.com/spreadsheets/d/14jiTz9keTwDEutn3Af44T_zT--8L2x9iyHRuZwjM-Dk/edit?gid=0#gid=0)
+
 ### _Sprint 2 Review_
+
 ### _Sprint 2 Retrospective_
