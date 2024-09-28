@@ -11,3 +11,7 @@ A continuación se adjuntan los documentos pertinentes:
 ## Script de Base de datos
 
 https://drive.google.com/file/d/1dh9owximTnO5CEo4RApdrOv0-fzPsrye/view?usp=drive_link
+
+## Sprint 2
+
+https://drive.google.com/drive/folders/1b4tbRofztLHsTHIq5JDZSZUOf3cr9zRk
