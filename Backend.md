@@ -15,3 +15,4 @@ https://drive.google.com/file/d/1dh9owximTnO5CEo4RApdrOv0-fzPsrye/view?usp=drive
 ## Sprint 2
 
 [Desarrollos Backend Sprint 2](https://drive.google.com/drive/folders/1b4tbRofztLHsTHIq5JDZSZUOf3cr9zRk)
+![MER Sprint 2](https://github.com/user-attachments/assets/ece72734-d2ee-4a3e-9f28-94010d47bacd)
