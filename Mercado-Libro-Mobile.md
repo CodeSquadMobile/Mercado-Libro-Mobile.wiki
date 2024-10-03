@@ -14,7 +14,6 @@ Base de datos: MySQL
 |---------------------------------|----------------------------- |--------------------|-----------------------|
 | Ñañez Nahir Nicolás             | nahir1009@gmail.com          | nahir1009          | Scrum Master/Developer|
 | Luna Dalla Lasta Marcelo Javier | ldl_marcelo@hotmail.com      | ldlmarcelo         | Developer             |
-| Victoria Ayala                  | Vicky_ayala1988@outlook.com  | victoriaayala123   | Developer             |
 | Plaza Leonardo                  | leonardoplaza70@hotmail.com  | Leopladom          | Developer             |
 | Nobiltá Ivette Jael             | nobiltaivette@gmail.com      | IvetteJN           | Developer             |
 
