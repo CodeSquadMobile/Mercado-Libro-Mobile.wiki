@@ -12,12 +12,15 @@ Base de datos: MySQL
 
 | Nombre                          | Correo Electrónico           | Usuario Github     |     Rol               |
 |---------------------------------|----------------------------- |--------------------|-----------------------|
-| Ñañez Nahir Nicolás             | nahir1009@gmail.com          | nahir1009          | Developer             |
+| Ñañez Nahir Nicolás             | nahir1009@gmail.com          | nahir1009          | Scrum Master/Developer|
 | Luna Dalla Lasta Marcelo Javier | ldl_marcelo@hotmail.com      | ldlmarcelo         | Developer             |
 | Victoria Ayala                  | Vicky_ayala1988@outlook.com  | victoriaayala123   | Developer             |
 | Plaza Leonardo                  | leonardoplaza70@hotmail.com  | Leopladom          | Developer             |
-| Nobiltá Ivette Jael             | nobiltaivette@gmail.com      | IvetteJN           | Scrum Master/Developer|
+| Nobiltá Ivette Jael             | nobiltaivette@gmail.com      | IvetteJN           | Developer             |
 
 BAJAS 9 de septiembre:
 - Agustin Ammazzagatti
 - Luciano De La Fuente
+
+BAJAS 17 de septiembre:
+- Victoria Ayala
