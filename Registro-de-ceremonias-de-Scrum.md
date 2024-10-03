@@ -36,6 +36,8 @@ En análisis...
 ### _Daily Sprint 2_ 
 [Sprint 2 DAILY](https://docs.google.com/spreadsheets/d/14jiTz9keTwDEutn3Af44T_zT--8L2x9iyHRuZwjM-Dk/edit?gid=0#gid=0)
 
+Novedades: 26/09 nuevo Scrum Master: Nahir Ñañez
+
 ### _Sprint 2 Review_
 
 ### _Sprint 2 Retrospective_
