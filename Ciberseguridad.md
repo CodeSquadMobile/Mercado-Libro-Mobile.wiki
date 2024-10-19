@@ -5,3 +5,4 @@
 * Publicar en la wiki los dos puntos anteriores.
 
 [Plan de seguridad MercadoLibro.pdf](https://github.com/user-attachments/files/17446921/Plan.de.seguridad.MercadoLibro.pdf)
+[Roles y Permisos de Usuario en MercadoLibro.pdf](https://github.com/user-attachments/files/17447436/Roles.y.Permisos.de.Usuario.en.MercadoLibro.pdf)
