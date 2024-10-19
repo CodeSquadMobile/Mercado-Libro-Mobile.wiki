@@ -4,4 +4,4 @@
 * Diseñar la autenticación con Auth0 o JWT fundamentando la elección.
 * Publicar en la wiki los dos puntos anteriores.
 
-[Plan de Seguridad para Mercado Libro](https://docs.google.com/spreadsheets/d/1YnrcWUhizj8kOwVBB27UaYgXa7wSQcAr3evB_F5qT9k/edit?usp=drive_link)
+[Plan de seguridad MercadoLibro.pdf](https://github.com/user-attachments/files/17446921/Plan.de.seguridad.MercadoLibro.pdf)
