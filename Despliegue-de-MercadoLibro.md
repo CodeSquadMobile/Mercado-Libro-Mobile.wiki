@@ -59,14 +59,20 @@ DATABASES = {
 
 }
 
-## Paso 4: Despliegue en Render
+## Paso 4: Cloudinary para imagenes
+1. Crear una cuenta en cloudinary.
+2. Obtener las credenciales
+3. pip install cloudinary y pip install django-cloudinary-storage. pip freeze > requirements.txt.
+4. Configurar las credenciales en settings.py
+
+## Paso 5: Despliegue en Render
 1. Crear la aplicación en Render
 * Dirígete a la consola de Render y crea un nuevo servicio web.
 * Elige tu repositorio y asegúrate de configurar las variables de entorno necesarias en la sección "Environment".
 2. Configurar el servicio de despliegue automático 
 * En la configuración de Render, habilita el "Deploy on Push" para que se despliegue automáticamente cuando hagas un push a la rama principal.
 
-## Paso 5: Pruebas
+## Paso 6: Pruebas
 1. Verificación del Backend 
 
 Después de completar el despliegue, verifica que el backend esté funcionando correctamente visitando la URL proporcionada por Render.
