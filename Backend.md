@@ -1,3 +1,7 @@
+**21/10:**
+se procede al despliegue del backend en la plataforma render, de la base de datos en clevercloud y de las imagenes en cloudinary. El proceso de despliegue queda registrado en otro apartado de la wiki.
+Se utilizarán estos endpoints para el consumo de la app.
+
 Repositorio Backend: 
 
 https://github.com/CodeSquadMobile/Backend-Mercado-Libro-Mobile
