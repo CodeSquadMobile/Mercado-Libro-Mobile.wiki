@@ -25,16 +25,17 @@ BAJAS 17 de septiembre:
 [Sprint 1 DAILY](https://docs.google.com/spreadsheets/d/1mwkLODumFvsDvjlHmugFYXhNQLplZMzWdLt541QSdBo/edit?usp=drive_link)
 
 ### _Sprint 1 Review_
-En análisis...
+
+[Sprint 1 Review.pdf](https://github.com/user-attachments/files/17461980/Sprint.1.Review.pdf)
 
 ### _Sprint 1 Retrospective_
 [Sprint 1 Retrospective](https://ideaboardz.com/for/Sprint%201/5388606)
 
 ### _Sprint 2 Planning_
-[Sprint 2 PLANNING](https://docs.google.com/document/d/1T9Z936aW0WJ8aBUQdZx-m8bMQqa1DhFq74y4Pxq2SKU/edit#heading=h.84il5kczplcr)
+[Minuta Sprint Planning - Sprint 2.pdf](https://github.com/user-attachments/files/17462001/Minuta.Sprint.Planning.-.Sprint.2.pdf)
 
 ### _Daily Sprint 2_ 
-[Sprint 2 DAILY](https://docs.google.com/spreadsheets/d/14jiTz9keTwDEutn3Af44T_zT--8L2x9iyHRuZwjM-Dk/edit?gid=0#gid=0)
+[_Daily Sprint 2.xlsx](https://github.com/user-attachments/files/17462012/_Daily.Sprint.2.xlsx)
 
 Novedades: 26/09 nuevo Scrum Master: Nahir Ñañez
 
