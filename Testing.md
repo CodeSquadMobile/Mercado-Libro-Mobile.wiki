@@ -21,3 +21,6 @@ Todas las evidencias de las pruebas realizadas, ya sean manuales o automatizadas
 [Testing cases Mercado Libro] (https://docs.google.com/spreadsheets/d/1PXTcWffzTIq30Zd0lfgiPE5fBt-2oKvO/edit?usp=sharing&ouid=102022500677579103667&rtpof=true&sd=true)
 
 ### Reporte de bugs
+
+Bug #1 - TC005
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/231
