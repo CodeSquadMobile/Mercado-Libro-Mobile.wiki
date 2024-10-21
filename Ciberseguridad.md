@@ -6,5 +6,4 @@
 
 [Ciberseguridad y Proyecto.pdf](https://github.com/user-attachments/files/17460405/Ciberseguridad.y.Proyecto.pdf)
 
-
 [Plan de Seguridad para Mercado Libro.pdf](https://github.com/user-attachments/files/17461136/Plan.de.Seguridad.para.Mercado.Libro.pdf)
