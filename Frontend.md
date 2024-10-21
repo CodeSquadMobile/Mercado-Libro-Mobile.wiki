@@ -11,7 +11,11 @@
 Sprint 2:
 
 Funcionalidades completas (diseño y desarrollo integrado)
+
 CRUD básico funcional: uno para productos/servicios y otro para clientes/usuarios.
+
 Actualizado todo el proyecto en GitHub como respaldo del proyecto. 
+
 Exportar la aplicación en un archivo .apk para poder probarlo y subirla a GitHub
+
 Demo final Video grupal con participación de todo el equipo describiendo todas las funcionalidades de la aplicación.
