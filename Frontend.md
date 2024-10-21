@@ -1,5 +1,6 @@
 ### Requerimientos frontend:
 
+_Sprint 1:_
 * Se debe presentar las activities permitiendo la navegabilidad de la aplicación propuesta (sin funcionalidad). Rama main del repositorio.
 * Incluir una pantalla para contacto.
 * Para agilizar la revisión de la navegabilidad, se recomienda hacen un video breve, de no más de 5 minutos, donde se observe el recorrido (lo puede hacer uno solo de los integrantes) y Documentar las capturas de las Activitys (diseño - print screen) en un ANEXO II del IEEE830.
@@ -8,7 +9,7 @@
 
 [Anexo II IEEE830 - Capturas de las vistas](https://drive.google.com/file/d/16wQJXq53DsSde6URnV2wOmfaoOAOEzdx/view?usp=drive_link)
 
-Sprint 2:
+_Sprint 2:_
 
 Funcionalidades completas (diseño y desarrollo integrado)
 
