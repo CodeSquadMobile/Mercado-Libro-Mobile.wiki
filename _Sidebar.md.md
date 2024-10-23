@@ -16,4 +16,6 @@
 
  * [[Despliegue de MercadoLibro]]
 
+* [[Aplicación]]
+
  * [[Video presentación de la app]]
