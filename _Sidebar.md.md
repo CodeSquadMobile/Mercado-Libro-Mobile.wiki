@@ -15,3 +15,5 @@
  * [[Registro de ceremonias de Scrum]]
 
  * [[Despliegue de MercadoLibro]]
+
+ * [[Video presentación de la app]]
