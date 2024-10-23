@@ -35,7 +35,8 @@ BAJAS 17 de septiembre:
 [Minuta Sprint Planning - Sprint 2.pdf](https://github.com/user-attachments/files/17462001/Minuta.Sprint.Planning.-.Sprint.2.pdf)
 
 ### _Daily Sprint 2_ 
-[_Daily Sprint 2.xlsx](https://github.com/user-attachments/files/17462012/_Daily.Sprint.2.xlsx)
+
+[_Daily.Sprint.2.xlsx](https://github.com/user-attachments/files/17492476/_Daily.Sprint.2.xlsx)
 
 Novedades: 26/09 nuevo Scrum Master: Nahir Ñañez
 
