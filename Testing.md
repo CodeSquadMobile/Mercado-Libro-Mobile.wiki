@@ -18,7 +18,7 @@ Para las pruebas móviles, utilizar Appium para automatizar las interacciones y 
 
 Todas las evidencias de las pruebas realizadas, ya sean manuales o automatizadas, deberán ser presentadas en el apartado Testing de la Wiki del proyecto. Se espera que la documentación sea clara y detallada, incluyendo capturas de pantalla, logs de las pruebas y análisis de los resultados.
 
-[Testing cases Mercado Libro] (https://docs.google.com/spreadsheets/d/1PXTcWffzTIq30Zd0lfgiPE5fBt-2oKvO/edit?usp=sharing&ouid=102022500677579103667&rtpof=true&sd=true)
+[Plan de Testing MercadoLibroMobile.pdf](https://github.com/user-attachments/files/17608984/Plan.de.Testing.MercadoLibroMobile.pdf)
 
 ### Reporte de bugs
 
