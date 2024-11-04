@@ -20,6 +20,8 @@ Todas las evidencias de las pruebas realizadas, ya sean manuales o automatizadas
 
 [Plan de Testing MercadoLibroMobile.pdf](https://github.com/user-attachments/files/17608984/Plan.de.Testing.MercadoLibroMobile.pdf)
 
+[Plantilla Testing Cases](https://docs.google.com/spreadsheets/d/10N8VB-SRv_eeGMl9hkIkPiZMHeJo3h4F/edit?usp=drive_link&ouid=118197003355275545803&rtpof=true&sd=true)
+
 ### Reporte de bugs
 
 Bug #1 - TC005
