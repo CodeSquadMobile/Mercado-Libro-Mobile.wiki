@@ -36,10 +36,12 @@ BAJAS 17 de septiembre:
 
 ### _Daily Sprint 2_ 
 
-[_Daily.Sprint.2.xlsx](https://github.com/user-attachments/files/17492476/_Daily.Sprint.2.xlsx)
+
 
 Novedades: 26/09 nuevo Scrum Master: Nahir Ñañez
 
 ### _Sprint 2 Review_
+
+[Sprint 2 Review.pdf](https://github.com/user-attachments/files/17624821/Sprint.2.Review.pdf)
 
 ### _Sprint 2 Retrospective_
