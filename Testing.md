@@ -26,3 +26,6 @@ Todas las evidencias de las pruebas realizadas, ya sean manuales o automatizadas
 
 Bug #1 - TC003
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/285
+
+#BUG002: Cierre de la app al navegar desde el carrito de compra
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/287
