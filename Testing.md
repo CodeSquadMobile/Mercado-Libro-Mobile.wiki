@@ -53,3 +53,5 @@ https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/294
 
 #Bug010:En la vista editar reseña al ingresar caracteres especiales o emojis se produce un error al editar la reseña 
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/295
+
+#Bug 011 Busqueda de libro no muestra mensaje cuando no ecuentra un producto: https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/296
