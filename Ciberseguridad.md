@@ -1,9 +1,10 @@
 ### Requerimientos Módulo Ciberseguridad
 
    
-[SistemadeGestiondeRiesgosYCiberseguridadMercadoLibro.pdf](https://github.com/user-attachments/files/17608856/SistemadeGestiondeRiesgosYCiberseguridadMercadoLibro.pdf)
+
            
 
+[Plan ciberseguridad MercadoLibro.pdf](https://github.com/user-attachments/files/17637930/Plan.ciberseguridad.MercadoLibro.pdf)
 
 
 
