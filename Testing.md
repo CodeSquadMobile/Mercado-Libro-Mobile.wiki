@@ -29,3 +29,12 @@ https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/285
 
 #BUG002: Cierre de la app al navegar desde el carrito de compra
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/287
+
+#BUG003: Solicita almacenar datos al regresar desde direcciones o métodos de pago
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/288
+
+#BUG004: Validación de tarjeta inválida
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/289
+
+#BUG005: Cifrado de datos de pago
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/290
