@@ -24,5 +24,5 @@ Todas las evidencias de las pruebas realizadas, ya sean manuales o automatizadas
 
 ### Reporte de bugs
 
-Bug #1 - TC005
-https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/231
+Bug #1 - TC003
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/285
