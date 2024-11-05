@@ -38,3 +38,18 @@ https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/289
 
 #BUG005: Cifrado de datos de pago
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/290
+
+#Bug006: No permite visualizar todas las opciones de la vista Perfil al girar la pantalla 
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/291
+
+#Bug007: Al ir al apartado reseñas aparece un card en blanco
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/292
+
+#bug008:al girar la pantalla en la vista de reseñas el card que contiene los comentarios se sobrepone al footer 
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/293
+
+#bug009:En la vista agregar una reseña al ingresar caracteres especiales o emojis se produce error
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/294
+
+#Bug010:En la vista editar reseña al ingresar caracteres especiales o emojis se produce un error al editar la reseña 
+https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/295
