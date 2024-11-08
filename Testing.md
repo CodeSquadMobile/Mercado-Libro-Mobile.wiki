@@ -27,31 +27,31 @@ Todas las evidencias de las pruebas realizadas, ya sean manuales o automatizadas
 Bug #1 - TC003
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/285
 
-#BUG002: Cierre de la app al navegar desde el carrito de compra
+#BUG002: TC010: Cierre de la app al navegar desde el carrito de compra
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/287
 
-#BUG003: Solicita almacenar datos al regresar desde direcciones o métodos de pago
+#BUG003: TC011: Solicita almacenar datos al regresar desde direcciones o métodos de pago
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/288
 
-#BUG004: Validación de tarjeta inválida
+#BUG004: TC011: Validación de tarjeta inválida
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/289
 
-#BUG005: Cifrado de datos de pago
+#BUG005: TC012: Cifrado de datos de pago
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/290
 
-#Bug006: No permite visualizar todas las opciones de la vista Perfil al girar la pantalla 
+#Bug006: TC007: No permite visualizar todas las opciones de la vista Perfil al girar la pantalla 
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/291
 
-#Bug007: Al ir al apartado reseñas aparece un card en blanco
+#Bug007: TC008: Al ir al apartado reseñas aparece un card en blanco
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/292
 
-#bug008:al girar la pantalla en la vista de reseñas el card que contiene los comentarios se sobrepone al footer 
+#bug008: TC008: al girar la pantalla en la vista de reseñas el card que contiene los comentarios se sobrepone al footer 
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/293
 
-#bug009:En la vista agregar una reseña al ingresar caracteres especiales o emojis se produce error
+#bug009: TC008: En la vista agregar una reseña al ingresar caracteres especiales o emojis se produce error
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/294
 
-#Bug010:En la vista editar reseña al ingresar caracteres especiales o emojis se produce un error al editar la reseña 
+#Bug010: TC008: En la vista editar reseña al ingresar caracteres especiales o emojis se produce un error al editar la reseña 
 https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/295
 
-#Bug 011 Busqueda de libro no muestra mensaje cuando no ecuentra un producto: https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/296
+#Bug 011 TC004: Busqueda de libro no muestra mensaje cuando no ecuentra un producto: https://github.com/CodeSquadMobile/Mercado-Libro-Mobile/issues/296
